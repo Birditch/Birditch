@@ -11,13 +11,13 @@
     <text x="246" y="106" fill="#8b949e" font-size="11" font-weight="800">PUBLIC / PRIVATE</text>
     <text x="377" y="106" fill="#f8fafc" font-size="18" font-weight="800">10 / 75</text>
     <text x="524" y="106" fill="#8b949e" font-size="11" font-weight="800">SOURCE VOLUME</text>
-    <text x="648" y="106" fill="#f8fafc" font-size="18" font-weight="800">299.2 MB</text>
-    <rect x="48" y="134" width="230" height="16" fill="#3178c6"><title>TypeScript 26.6%</title></rect><rect x="278" y="134" width="169" height="16" fill="#b07219"><title>Java 19.6%</title></rect><rect x="447" y="134" width="161" height="16" fill="#00ADD8"><title>Go 18.6%</title></rect><rect x="608" y="134" width="126" height="16" fill="#882B0F"><title>ActionScript 14.6%</title></rect><rect x="734" y="134" width="37" height="16" fill="#41b883"><title>Vue 4.3%</title></rect><rect x="771" y="134" width="33" height="16" fill="#00B4AB"><title>Dart 3.8%</title></rect><rect x="804" y="134" width="22" height="16" fill="#A97BFF"><title>Kotlin 2.6%</title></rect><rect x="826" y="134" width="20" height="16" fill="#f1e05a"><title>JavaScript 2.3%</title></rect><rect x="846" y="134" width="66" height="16" fill="#6e7681"><title>Other 7.4%</title></rect>
+    <text x="648" y="106" fill="#f8fafc" font-size="18" font-weight="800">299.4 MB</text>
+    <rect x="48" y="134" width="230" height="16" fill="#3178c6"><title>TypeScript 26.7%</title></rect><rect x="278" y="134" width="169" height="16" fill="#b07219"><title>Java 19.6%</title></rect><rect x="447" y="134" width="161" height="16" fill="#00ADD8"><title>Go 18.7%</title></rect><rect x="608" y="134" width="126" height="16" fill="#882B0F"><title>ActionScript 14.6%</title></rect><rect x="734" y="134" width="38" height="16" fill="#41b883"><title>Vue 4.3%</title></rect><rect x="772" y="134" width="33" height="16" fill="#00B4AB"><title>Dart 3.8%</title></rect><rect x="805" y="134" width="22" height="16" fill="#A97BFF"><title>Kotlin 2.6%</title></rect><rect x="827" y="134" width="20" height="16" fill="#f1e05a"><title>JavaScript 2.3%</title></rect><rect x="847" y="134" width="65" height="16" fill="#6e7681"><title>Other 7.4%</title></rect>
     
         <g>
           <rect x="48" y="176" width="10" height="10" rx="2" fill="#3178c6"/>
           <text x="66" y="185" fill="#f8fafc" font-size="14" font-weight="800">TypeScript</text>
-          <text x="460" y="185" text-anchor="end" fill="#c9d1d9" font-size="13" font-weight="700">26.6% · 79.7 MB</text>
+          <text x="460" y="185" text-anchor="end" fill="#c9d1d9" font-size="13" font-weight="700">26.7% · 79.8 MB</text>
           <rect x="48" y="196" width="412" height="5" rx="2" fill="#21262d"/>
           <rect x="48" y="196" width="110" height="5" rx="2" fill="#3178c6"/>
         </g>
@@ -31,7 +31,7 @@
         <g>
           <rect x="48" y="220" width="10" height="10" rx="2" fill="#00ADD8"/>
           <text x="66" y="229" fill="#f8fafc" font-size="14" font-weight="800">Go</text>
-          <text x="460" y="229" text-anchor="end" fill="#c9d1d9" font-size="13" font-weight="700">18.6% · 55.8 MB</text>
+          <text x="460" y="229" text-anchor="end" fill="#c9d1d9" font-size="13" font-weight="700">18.7% · 55.9 MB</text>
           <rect x="48" y="240" width="412" height="5" rx="2" fill="#21262d"/>
           <rect x="48" y="240" width="77" height="5" rx="2" fill="#00ADD8"/>
         </g>
